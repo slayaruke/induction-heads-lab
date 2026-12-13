@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.gif" width="860"></p>
+
 # 🔬 induction-heads-lab
 
 **Finding, measuring and breaking the attention heads that let GPT-2 copy from its own context.**
