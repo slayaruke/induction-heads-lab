@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.gif" width="860"></p>
 
+<p align="center"><a href="STORY.md">📖 read the story behind this project</a></p>
+
 # 🔬 induction-heads-lab
 
 **Finding, measuring and breaking the attention heads that let GPT-2 copy from its own context.**
